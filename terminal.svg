@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" role="img" aria-label="Terminal showing whoami output">
+  <defs>
+    <clipPath id="c1"><rect x="40" y="70" width="0" height="30"><animate attributeName="width" from="0" to="680" begin="0.4s" dur="0.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="40" y="100" width="0" height="30"><animate attributeName="width" from="0" to="680" begin="1.2s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="40" y="130" width="0" height="30"><animate attributeName="width" from="0" to="680" begin="2.4s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="40" y="160" width="0" height="30"><animate attributeName="width" from="0" to="680" begin="3.4s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="40" y="190" width="0" height="30"><animate attributeName="width" from="0" to="680" begin="4.8s" dur="1s" fill="freeze"/></rect></clipPath>
+    <style>
+      text { font-family: Consolas, 'Courier New', monospace; font-size: 16px; }
+      .p { fill: #f4c95d; }
+      .c { fill: #ffffff; }
+      .o { fill: #4ecdc4; }
+      .r { fill: #ff6b9d; }
+      .cur { fill: #f4c95d; animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="760" height="250" rx="14" fill="#1a1423"/>
+  <rect width="760" height="40" rx="14" fill="#2a2035"/>
+  <rect y="26" width="760" height="14" fill="#2a2035"/>
+  <circle cx="26" cy="20" r="7" fill="#ff6b9d"/>
+  <circle cx="48" cy="20" r="7" fill="#f4c95d"/>
+  <circle cx="70" cy="20" r="7" fill="#4ecdc4"/>
+  <text x="380" y="25" text-anchor="middle" fill="#9e8fb0" style="font-size:13px">edith@knust: ~</text>
+
+  <g clip-path="url(#c1)"><text x="40" y="90"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g>
+  <g clip-path="url(#c2)"><text x="40" y="120"><tspan class="o">edith — cs student, backend dev</tspan></text></g>
+  <g clip-path="url(#c3)"><text x="40" y="150"><tspan class="p">$ </tspan><tspan class="c">cat now.txt</tspan></text></g>
+  <g clip-path="url(#c4)"><text x="40" y="180"><tspan class="o">ai & backend dev @ nony corp</tspan></text></g>
+  <g clip-path="url(#c5)"><text x="40" y="210"><tspan class="p">$ </tspan><tspan class="r">ship daily. keep learning.</tspan></text></g>
+  <rect class="cur" x="292" y="196" width="10" height="18"/>
+</svg>
