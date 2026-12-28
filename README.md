@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Edith Dziwornu — backend dev, applied AI" width="100%"/>
+<img src="header.svg" alt="Edith Dziwornu — backend dev, applied AI" width="100%"/>
 
 <br/>
 
-<img src="assets/terminal.svg" alt="terminal: whoami" width="640"/>
+<img src="terminal.svg" alt="terminal: whoami" width="640"/>
 
 </div>
 
