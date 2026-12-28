@@ -64,7 +64,10 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/demmacrushga/demmacrushga/output/snake.svg" alt="contribution snake"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/demmacrushga/demmacrushga/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/demmacrushga/demmacrushga/output/snake.svg" alt="contribution snake"/>
+</picture>
 
 </div>
 
